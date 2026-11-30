@@ -4,3 +4,6 @@
   command = "npm run build"
   publish = ".next"
   environment = { NODE_VERSION = "20" }
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
